@@ -1,0 +1,33 @@
+{
+  "id": "databasement",
+  "recipe": "databasement-v1",
+  "version": "1.10.12.1",
+  "publisher": "Lu Yifei",
+  "help": "https://github.com/LuYifei-TOS-Apps/tos-databasement#readme",
+  "official": "https://github.com/David-Crty/databasement",
+  "platforms": ["x86_64", "aarch64"],
+  "category": ["Utilities"],
+  "languages": {
+    "en-us": {
+      "name": "Databasement",
+      "auth": "David Crty and Databasement contributors",
+      "descript": "Configure database backups, run backup jobs and download snapshots from the web interface.",
+      "important": "Open port 19270 and create the first administrator account.",
+      "release_note": "Initial TOS package based on Databasement 1.10.12."
+    },
+    "zh-cn": {
+      "name": "Databasement",
+      "auth": "David Crty 及 Databasement 贡献者",
+      "descript": "在网页中配置数据库备份、运行备份任务并下载快照。",
+      "important": "打开 19270 端口，创建首个管理员账号。",
+      "release_note": "基于 Databasement 1.10.12 的首个 TOS 版本。"
+    },
+    "zh-hk": {
+      "name": "Databasement",
+      "auth": "David Crty 及 Databasement 貢獻者",
+      "descript": "在網頁中設定資料庫備份、執行備份工作並下載快照。",
+      "important": "開啟 19270 連接埠，建立首個管理員帳號。",
+      "release_note": "以 Databasement 1.10.12 為基礎的首個 TOS 版本。"
+    }
+  }
+}

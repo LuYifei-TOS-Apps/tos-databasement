@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-label="Databasement">
+  <rect x="16" y="16" width="224" height="224" rx="44" fill="#173c4b"/>
+  <path d="M63 82v77c0 16 27 29 60 29 13 0 26-2 36-6m-96-64c0 16 27 29 60 29 18 0 34-4 45-10m-105-55c0-16 27-29 60-29s60 13 60 29-27 29-60 29-60-13-60-29Zm120 0v33" fill="none" stroke="#d6edf0" stroke-width="10" stroke-linecap="round"/>
+  <path d="M182 133v52m-19-18 19 18 19-18" fill="none" stroke="#80c8af" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
